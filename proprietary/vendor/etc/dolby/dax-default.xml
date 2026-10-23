@@ -1401,7 +1401,6 @@
     </data>
   </profile>
   <tuning name="speaker_landscape" endpoint_type="speaker" mono_device="false" tuned_rate="48000" orientation="1" output_channels="2">
-    <device_id id="default_internal_speaker" endpoint_port="internal_speaker"/>
     <device_id id="speaker_landscape" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
@@ -1807,6 +1806,7 @@
     </data>
   </tuning>
   <tuning name="speaker_portrait" endpoint_type="speaker" mono_device="false" tuned_rate="48000" orientation="0" output_channels="2">
+    <device_id id="default_internal_speaker" endpoint_port="internal_speaker"/>
     <device_id id="speaker_portrait" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
