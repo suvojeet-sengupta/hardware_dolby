@@ -109,52 +109,52 @@
   <preset id="1" type="geq">
     <data>
       <graphic-equalizer-bands>
-        <band_geq frequency="47" gain="0"/>
-        <band_geq frequency="141" gain="0"/>
-        <band_geq frequency="234" gain="0"/>
-        <band_geq frequency="328" gain="0"/>
+        <band_geq frequency="47" gain="80"/>
+        <band_geq frequency="141" gain="72"/>
+        <band_geq frequency="234" gain="48"/>
+        <band_geq frequency="328" gain="16"/>
         <band_geq frequency="469" gain="0"/>
-        <band_geq frequency="656" gain="0"/>
-        <band_geq frequency="844" gain="0"/>
-        <band_geq frequency="1031" gain="0"/>
+        <band_geq frequency="656" gain="-16"/>
+        <band_geq frequency="844" gain="-16"/>
+        <band_geq frequency="1031" gain="-8"/>
         <band_geq frequency="1313" gain="0"/>
-        <band_geq frequency="1688" gain="0"/>
-        <band_geq frequency="2250" gain="0"/>
-        <band_geq frequency="3000" gain="0"/>
-        <band_geq frequency="3750" gain="0"/>
-        <band_geq frequency="4688" gain="0"/>
-        <band_geq frequency="5813" gain="0"/>
-        <band_geq frequency="7125" gain="0"/>
-        <band_geq frequency="9000" gain="0"/>
-        <band_geq frequency="11250" gain="0"/>
-        <band_geq frequency="13875" gain="0"/>
-        <band_geq frequency="19688" gain="0"/>
+        <band_geq frequency="1688" gain="16"/>
+        <band_geq frequency="2250" gain="24"/>
+        <band_geq frequency="3000" gain="24"/>
+        <band_geq frequency="3750" gain="16"/>
+        <band_geq frequency="4688" gain="16"/>
+        <band_geq frequency="5813" gain="24"/>
+        <band_geq frequency="7125" gain="32"/>
+        <band_geq frequency="9000" gain="32"/>
+        <band_geq frequency="11250" gain="32"/>
+        <band_geq frequency="13875" gain="24"/>
+        <band_geq frequency="19688" gain="16"/>
       </graphic-equalizer-bands>
     </data>
   </preset>
   <preset id="2" type="geq">
     <data>
       <graphic-equalizer-bands>
-        <band_geq frequency="47" gain="0"/>
-        <band_geq frequency="141" gain="0"/>
-        <band_geq frequency="234" gain="0"/>
-        <band_geq frequency="328" gain="0"/>
+        <band_geq frequency="47" gain="80"/>
+        <band_geq frequency="141" gain="80"/>
+        <band_geq frequency="234" gain="56"/>
+        <band_geq frequency="328" gain="24"/>
         <band_geq frequency="469" gain="0"/>
-        <band_geq frequency="656" gain="0"/>
-        <band_geq frequency="844" gain="0"/>
-        <band_geq frequency="1031" gain="0"/>
+        <band_geq frequency="656" gain="-8"/>
+        <band_geq frequency="844" gain="-8"/>
+        <band_geq frequency="1031" gain="-8"/>
         <band_geq frequency="1313" gain="0"/>
         <band_geq frequency="1688" gain="0"/>
         <band_geq frequency="2250" gain="0"/>
-        <band_geq frequency="3000" gain="0"/>
-        <band_geq frequency="3750" gain="0"/>
-        <band_geq frequency="4688" gain="0"/>
-        <band_geq frequency="5813" gain="0"/>
-        <band_geq frequency="7125" gain="0"/>
-        <band_geq frequency="9000" gain="0"/>
-        <band_geq frequency="11250" gain="0"/>
-        <band_geq frequency="13875" gain="0"/>
-        <band_geq frequency="19688" gain="0"/>
+        <band_geq frequency="3000" gain="8"/>
+        <band_geq frequency="3750" gain="16"/>
+        <band_geq frequency="4688" gain="24"/>
+        <band_geq frequency="5813" gain="40"/>
+        <band_geq frequency="7125" gain="48"/>
+        <band_geq frequency="9000" gain="56"/>
+        <band_geq frequency="11250" gain="56"/>
+        <band_geq frequency="13875" gain="48"/>
+        <band_geq frequency="19688" gain="32"/>
       </graphic-equalizer-bands>
     </data>
   </preset>
@@ -291,24 +291,24 @@
   <preset id="8" type="geq">
     <data>
       <graphic-equalizer-bands>
-        <band_geq frequency="47" gain="0"/>
-        <band_geq frequency="141" gain="0"/>
-        <band_geq frequency="234" gain="0"/>
+        <band_geq frequency="47" gain="32"/>
+        <band_geq frequency="141" gain="24"/>
+        <band_geq frequency="234" gain="8"/>
         <band_geq frequency="328" gain="0"/>
-        <band_geq frequency="469" gain="0"/>
-        <band_geq frequency="656" gain="0"/>
-        <band_geq frequency="844" gain="0"/>
+        <band_geq frequency="469" gain="-16"/>
+        <band_geq frequency="656" gain="-24"/>
+        <band_geq frequency="844" gain="-16"/>
         <band_geq frequency="1031" gain="0"/>
-        <band_geq frequency="1313" gain="0"/>
-        <band_geq frequency="1688" gain="0"/>
-        <band_geq frequency="2250" gain="0"/>
-        <band_geq frequency="3000" gain="0"/>
-        <band_geq frequency="3750" gain="0"/>
-        <band_geq frequency="4688" gain="0"/>
-        <band_geq frequency="5813" gain="0"/>
-        <band_geq frequency="7125" gain="0"/>
-        <band_geq frequency="9000" gain="0"/>
-        <band_geq frequency="11250" gain="0"/>
+        <band_geq frequency="1313" gain="16"/>
+        <band_geq frequency="1688" gain="32"/>
+        <band_geq frequency="2250" gain="48"/>
+        <band_geq frequency="3000" gain="56"/>
+        <band_geq frequency="3750" gain="56"/>
+        <band_geq frequency="4688" gain="48"/>
+        <band_geq frequency="5813" gain="32"/>
+        <band_geq frequency="7125" gain="24"/>
+        <band_geq frequency="9000" gain="16"/>
+        <band_geq frequency="11250" gain="8"/>
         <band_geq frequency="13875" gain="0"/>
         <band_geq frequency="19688" gain="0"/>
       </graphic-equalizer-bands>
@@ -317,26 +317,26 @@
   <preset id="9" type="geq">
     <data>
       <graphic-equalizer-bands>
-        <band_geq frequency="47" gain="0"/>
-        <band_geq frequency="141" gain="0"/>
-        <band_geq frequency="234" gain="0"/>
-        <band_geq frequency="328" gain="0"/>
+        <band_geq frequency="47" gain="-96"/>
+        <band_geq frequency="141" gain="-64"/>
+        <band_geq frequency="234" gain="-32"/>
+        <band_geq frequency="328" gain="-16"/>
         <band_geq frequency="469" gain="0"/>
-        <band_geq frequency="656" gain="0"/>
-        <band_geq frequency="844" gain="0"/>
-        <band_geq frequency="1031" gain="0"/>
-        <band_geq frequency="1313" gain="0"/>
-        <band_geq frequency="1688" gain="0"/>
-        <band_geq frequency="2250" gain="0"/>
-        <band_geq frequency="3000" gain="0"/>
-        <band_geq frequency="3750" gain="0"/>
-        <band_geq frequency="4688" gain="0"/>
+        <band_geq frequency="656" gain="8"/>
+        <band_geq frequency="844" gain="16"/>
+        <band_geq frequency="1031" gain="24"/>
+        <band_geq frequency="1313" gain="40"/>
+        <band_geq frequency="1688" gain="48"/>
+        <band_geq frequency="2250" gain="48"/>
+        <band_geq frequency="3000" gain="40"/>
+        <band_geq frequency="3750" gain="24"/>
+        <band_geq frequency="4688" gain="8"/>
         <band_geq frequency="5813" gain="0"/>
-        <band_geq frequency="7125" gain="0"/>
-        <band_geq frequency="9000" gain="0"/>
-        <band_geq frequency="11250" gain="0"/>
-        <band_geq frequency="13875" gain="0"/>
-        <band_geq frequency="19688" gain="0"/>
+        <band_geq frequency="7125" gain="-8"/>
+        <band_geq frequency="9000" gain="-16"/>
+        <band_geq frequency="11250" gain="-24"/>
+        <band_geq frequency="13875" gain="-32"/>
+        <band_geq frequency="19688" gain="-48"/>
       </graphic-equalizer-bands>
     </data>
   </preset>
@@ -463,17 +463,17 @@
       <endpoint_type id="speaker">
         <include ieq_preset="3"/>
         <ieq-enable value="true"/>
-        <ieq-amount value="8"/>
+        <ieq-amount value="10"/>
         <calibration-boost value="0"/>
         <mi-dialog-enhancer-steering-enable value="false"/>
         <dialog-enhancer-enable value="true"/>
-        <dialog-enhancer-amount value="7"/>
+        <dialog-enhancer-amount value="9"/>
         <dialog-enhancer-ducking value="0"/>
         <mi-virtualizer-binaural-steering-enable value="false"/>
         <peak-value value="256"/>
         <surround-decoder-enable value="true"/>
-        <surround-boost value="80"/>
-        <volmax-boost value="55"/>
+        <surround-boost value="96"/>
+        <volmax-boost value="64"/>
         <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-256"/>
@@ -485,7 +485,7 @@
         <volume-leveler-out-target value="-256"/>
         <graphic-equalizer-enable value="true"/>
         <virtualizer-enable value="true"/>
-        <virtualizer-start-band value="5"/>
+        <virtualizer-start-band value="3"/>
         <headphone-virtualizer-steerer-source-distance value="4"/>
         <bass-enhancer-enable value="false"/>
         <virtual-bass-process-enable value="true"/>
@@ -569,7 +569,7 @@
       <endpoint_type id="speaker">
         <include ieq_preset="2"/>
         <ieq-enable value="true"/>
-        <ieq-amount value="14"/>
+        <ieq-amount value="10"/>
         <calibration-boost value="0"/>
         <mi-dialog-enhancer-steering-enable value="false"/>
         <dialog-enhancer-enable value="false"/>
@@ -578,8 +578,8 @@
         <mi-virtualizer-binaural-steering-enable value="false"/>
         <peak-value value="256"/>
         <surround-decoder-enable value="true"/>
-        <surround-boost value="0"/>
-        <volmax-boost value="22"/>
+        <surround-boost value="40"/>
+        <volmax-boost value="48"/>
         <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-256"/>
@@ -590,8 +590,8 @@
         <volume-leveler-in-target value="-256"/>
         <volume-leveler-out-target value="-256"/>
         <graphic-equalizer-enable value="true"/>
-        <virtualizer-enable value="false"/>
-        <virtualizer-start-band value="0"/>
+        <virtualizer-enable value="true"/>
+        <virtualizer-start-band value="6"/>
         <headphone-virtualizer-steerer-source-distance value="4"/>
         <bass-enhancer-enable value="false"/>
         <virtual-bass-process-enable value="false"/>
@@ -684,8 +684,8 @@
         <mi-virtualizer-binaural-steering-enable value="false"/>
         <peak-value value="256"/>
         <surround-decoder-enable value="true"/>
-        <surround-boost value="0"/>
-        <volmax-boost value="16"/>
+        <surround-boost value="32"/>
+        <volmax-boost value="48"/>
         <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-256"/>
@@ -696,8 +696,8 @@
         <volume-leveler-in-target value="-256"/>
         <volume-leveler-out-target value="-256"/>
         <graphic-equalizer-enable value="true"/>
-        <virtualizer-enable value="false"/>
-        <virtualizer-start-band value="0"/>
+        <virtualizer-enable value="true"/>
+        <virtualizer-start-band value="6"/>
         <headphone-virtualizer-steerer-source-distance value="4"/>
         <bass-enhancer-enable value="false"/>
         <virtual-bass-process-enable value="false"/>
@@ -1203,19 +1203,19 @@
       <surround-decoder-diffuse-relocating-to-front-amount value="0"/>
       <advanced-headphone-virtualizer-lr-angle value="45"/>
       <endpoint_type id="speaker">
-        <include ieq_preset="2"/>
-        <ieq-enable value="false"/>
-        <ieq-amount value="5"/>
+        <include ieq_preset="1"/>
+        <ieq-enable value="true"/>
+        <ieq-amount value="8"/>
         <calibration-boost value="0"/>
         <mi-dialog-enhancer-steering-enable value="false"/>
-        <dialog-enhancer-enable value="true"/>
+        <dialog-enhancer-enable value="false"/>
         <dialog-enhancer-amount value="4"/>
         <dialog-enhancer-ducking value="0"/>
         <mi-virtualizer-binaural-steering-enable value="false"/>
         <peak-value value="240"/>
         <surround-decoder-enable value="true"/>
-        <surround-boost value="48"/>
-        <volmax-boost value="47"/>
+        <surround-boost value="64"/>
+        <volmax-boost value="55"/>
         <hearing-protection-enable value="false"/>
         <hearing-protection-rms-averaging-time-win-len value="6"/>
         <hearing-protection-rms-attenuation-target value="-256"/>
@@ -1227,7 +1227,7 @@
         <volume-leveler-out-target value="-256"/>
         <graphic-equalizer-enable value="true"/>
         <virtualizer-enable value="true"/>
-        <virtualizer-start-band value="0"/>
+        <virtualizer-start-band value="2"/>
         <headphone-virtualizer-steerer-source-distance value="4"/>
         <bass-enhancer-enable value="false"/>
         <virtual-bass-process-enable value="true"/>
@@ -1315,7 +1315,7 @@
         <calibration-boost value="0"/>
         <mi-dialog-enhancer-steering-enable value="false"/>
         <dialog-enhancer-enable value="true"/>
-        <dialog-enhancer-amount value="7"/>
+        <dialog-enhancer-amount value="12"/>
         <dialog-enhancer-ducking value="0"/>
         <mi-virtualizer-binaural-steering-enable value="false"/>
         <peak-value value="240"/>
